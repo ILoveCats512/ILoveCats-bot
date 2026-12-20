@@ -9,7 +9,7 @@ export const botConfig = {
   // - "idle"      = yellow moon
   // - "dnd"       = red do-not-disturb
   // - "invisible" = appears offline
-  presence: {green dot} 
+  presence: {
     // Current online state shown on Discord.
     status: "online",
 
@@ -21,7 +21,7 @@ export const botConfig = {
     // 3 = Watching
     // 4 = Custom
     // 5 = Competing
-    activities: [0 yarn]
+    activities: [
       {
         name: "Custom Status", // required by Discord API, not shown in the client
         state: "meow :3",     // this is what people actually see
