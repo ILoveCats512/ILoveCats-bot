@@ -23,7 +23,7 @@ export const botConfig = {
     // 5 = Competing
     activities: [0 with yarn]
       {
-        name: "online", // required by Discord API, not shown in the client
+        name: "Custom Status", // required by Discord API, not shown in the client
         state: "meow :3",     // this is what people actually see
         type: 4,               // Custom
       },
